@@ -1,0 +1,37 @@
+.container {
+  min-height: 72vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 92px 20px 88px;
+}
+
+.container h1 {
+  font-size: clamp(5rem, 16vw, 9rem);
+  margin: 0;
+  color: #7c8cff;
+  letter-spacing: -0.08em;
+}
+
+.container p {
+  color: var(--text-sub);
+  max-width: 520px;
+  line-height: 1.7;
+}
+
+.link {
+  margin-top: 20px;
+  text-decoration: none;
+  padding: 10px 30px;
+  background: linear-gradient(135deg, #7c8cff, #14b8a6);
+  color: white;
+  border-radius: 999px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 14px 28px rgba(124, 140, 255, 0.24);
+}
+
+.link:hover {
+  transform: translateY(-2px);
+}

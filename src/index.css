@@ -1,0 +1,16 @@
+:root {
+  --bg-main: #0a0a0c;      /* Fundo ultra dark */
+  --bg-card: #141417;      /* Card levemente mais claro que o fundo */
+  --text-h: #f7f8ff;       /* Branco gelo para títulos */
+  --text-sub: #9494a3;     /* Cinza médio para descrições */
+  --border-color: #1f1f23; /* Borda sutil */
+  --accent: #aa3bff;       /* Roxo Neon (Drip) */
+  
+  background-color: var(--bg-main);
+  color: var(--text-sub);
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-main);
+}
